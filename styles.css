@@ -240,3 +240,13 @@ html{scroll-behavior:auto}
 .n u i[data-score="14"] { width: 70%; }
 .n u i[data-score="13"] { width: 65%; }
 .n u i[data-score="12"] { width: 60%; }
+
+/* Parcours : lecture structurée sur ordinateur et mobile. */
+#parcours .parcours-grid { align-items: start; }
+#parcours #notes { margin: 0 0 24px; }
+#parcours .profile-first { border-top: 0; padding-top: 0; }
+#parcours .profile-date { color: var(--muted); font-size: 14px; margin: 0 0 11px; }
+#parcours .profile-list { list-style: none; padding: 0; margin: 12px 0 0; }
+#parcours .profile-list li { margin: 0 0 13px; padding-left: 12px; border-left: 2px solid var(--line); }
+#parcours .profile-list li:last-child { margin-bottom: 0; }
+#parcours .profile-extra { margin-top: 10px; }
